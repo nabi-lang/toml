@@ -14,7 +14,7 @@ follows std's `nabion` module: `parse` / `to_str` / `from_str` / `to_value` /
 nabi add toml
 ```
 
-Needs Nabi 0.1 or later.
+Needs Nabi 0.2 or later.
 
 ## Usage
 
