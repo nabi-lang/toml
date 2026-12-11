@@ -13,7 +13,7 @@ pub mod write;
 
 mod convert;
 
-pub use datetime::{Date, Time, Datetime};
+pub use datetime::{Date, Datetime, Time};
 
 /// A TOML value. A document is a `Table`; tables keep insertion order.
 #[derive(Clone, PartialEq, Debug)]

@@ -1,7 +1,7 @@
 // Tests: toml-test (tests/valid.txt, tests/invalid.txt), round trips,
 // errors, typed decode / encode.
 
-use pkg::{Value, Datetime, Date, Time, Version, Options};
+use pkg::{Date, Datetime, Options, Time, Value, Version};
 use std::fs;
 
 fn expect(ok: bool, what: str) {
