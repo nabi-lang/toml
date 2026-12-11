@@ -3,7 +3,7 @@
 //! origin kept by path so redefinitions are caught.
 
 use pkg::datetime;
-use pkg::{Value, TomlError, Version};
+use pkg::{TomlError, Value, Version};
 
 // How a table (or array) came to be; tables made inside inline values
 // are not tracked (nothing can reach them).

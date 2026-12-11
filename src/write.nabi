@@ -1,7 +1,7 @@
 //! TOML text of a table: plain keys first, then `[table]` sections and
 //! `[[array]]` elements, each table under its full dotted header.
 
-use pkg::{Value, Datetime, Options, Version};
+use pkg::{Datetime, Options, Value, Version};
 
 /// `t` as a document.
 pub fn document(t: Dict<str, Value>, o: Options) -> str {
